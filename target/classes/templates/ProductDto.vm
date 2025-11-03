@@ -1,0 +1,13 @@
+package com.tienda.dto;
+
+public class ${className} {
+    private String ${attributeName};
+
+    public String get${attributeNameCapitalized}() {
+        return ${attributeName};
+    }
+
+    public void set${attributeNameCapitalized}(String ${attributeName}) {
+        this.${attributeName} = ${attributeName};
+    }
+}
